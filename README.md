@@ -1,69 +1,116 @@
-# Welcome to your Lovable project
+# 📚 Literary Journey
 
-## Project info
+A modern React + TypeScript web app for discovering books, viewing details, and writing reviews — featuring a clean UI, smooth animations, and modular architecture.
 
-**URL**: https://lovable.dev/projects/76080f8b-b1aa-43c2-9735-dc9449f34d47
+⸻
 
-## How can I edit this code?
+🚀 Overview
 
-There are several ways of editing your application.
+Literary Journey offers an elegant front-end experience for book lovers. Users can browse featured titles, search by author, ISBN, or title, view detailed book info, and manage reviews through a responsive, animated interface.
+(Currently uses mocked APIs for local development.)
 
-**Use Lovable**
+⸻
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/76080f8b-b1aa-43c2-9735-dc9449f34d47) and start prompting.
+✨ Features
+•🔍 Search & Filter — Search books by title, author, or ISBN (URL-synced queries).
+•📖 Book Details — View book metadata, categories, and user reviews.
+•✏️ Review System — Add, edit, and delete reviews (mocked).
+•🔐 Mock Authentication — Simple login/register with token stored in localStorage.
+•💫 Modern UI — Built with Tailwind CSS + shadcn/ui and animated using Framer Motion.
+•⚡ Smooth Performance — Powered by Vite, React Query, and efficient component design.
 
-Changes made via Lovable will be committed automatically to this repo.
+⸻
 
-**Use your preferred IDE**
+🧰 Tech Stack
+•Frontend: React 18, TypeScript, Vite 5
+•Styling: Tailwind CSS, shadcn/ui (Radix primitives)
+•Routing: React Router v6
+•State & Data: TanStack Query, Axios
+•Animations: Framer Motion
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+⸻
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+🛠️ Getting Started
 
-Follow these steps:
+Prerequisites
+•Node.js v18+ (v20+ recommended)
+•npm, pnpm, or bun
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Installation
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+npm install        # or pnpm install / bun install
 
-# Step 3: Install the necessary dependencies.
-npm i
+Run Development Server
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
-```
 
-**Edit a file directly in GitHub**
+Build for Production
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+npm run build
 
-**Use GitHub Codespaces**
+Preview Production Build
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+npm run preview
 
-## What technologies are used for this project?
+Lint
 
-This project is built with .
+npm run lint
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+⸻
 
-## How can I deploy this project?
+📂 Project Structure
 
-Simply open [Lovable](https://lovable.dev/projects/76080f8b-b1aa-43c2-9735-dc9449f34d47) and click on Share -> Publish.
+.
+├─ public/
+│  ├─ favicon.ico
+│  └─ placeholder.svg
+├─ src/
+│  ├─ components/
+│  │  ├─ ui/                # shadcn/ui components
+│  │  ├─ AuthForms.tsx
+│  │  ├─ BookCard.tsx
+│  │  ├─ Navbar.tsx
+│  │  ├─ ReviewCard.tsx
+│  │  └─ SearchBar.tsx
+│  ├─ pages/
+│  │  ├─ BookDetails.tsx
+│  │  ├─ Index.tsx
+│  │  ├─ Login.tsx
+│  │  ├─ Profile.tsx
+│  │  └─ Register.tsx
+│  ├─ services/
+│  │  ├─ api.ts             # Axios instance
+│  │  └─ bookService.ts     # Mocked data services
+│  ├─ hooks/
+│  │  ├─ use-mobile.tsx
+│  │  └─ use-toast.ts
+│  ├─ lib/utils.ts
+│  ├─ index.css
+│  ├─ App.tsx
+│  └─ main.tsx
+├─ tailwind.config.ts
+├─ vite.config.ts
+└─ tsconfig.json
 
-## I want to use a custom domain - is that possible?
+⸻
 
-We don't support custom domains (yet). If you want to deploy your project under your own domain then we recommend using Netlify. Visit our docs for more details: [Custom domains](https://docs.lovable.dev/tips-tricks/custom-domain/)
+⚙️ Configuration
+•Aliases: @ → ./src
+•Port: Dev server runs on 8080
+•Tailwind Theme: Configured via tailwind.config.ts and src/index.css
+
+⸻
+
+🧪 Mock API & Auth
+•All book and review data is mocked in src/services/bookService.ts.
+•Authentication is simulated — login/register sets a fake token (bookapp_token) in localStorage.
+•API calls use a shared Axios instance (src/services/api.ts) with a placeholder URL.
+
+🔧 To connect a real backend later, replace mocked functions in bookService.ts with live endpoints.
+
+⸻
+
+📝 Notes
+
+This project currently focuses on the front-end architecture and UX flow.
+It can easily integrate with a backend for real authentication and persistent data.
